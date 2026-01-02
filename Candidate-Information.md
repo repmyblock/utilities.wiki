@@ -13,11 +13,11 @@ https://www.elections.il.gov/ElectionOperations/CandidateFilingSearch.aspx?ID=9h
 ### Kansas_(last check 1/1/2026)_
 https://sos.ks.gov/elections/elections_upcoming_candidate.aspx<BR>
 
-### Kentuky_(last check 1/1/2026)_
+### Kentucky_(last check 1/1/2026)_
 https://web.sos.ky.gov/CandidateFilings/<BR>
 
 ### Maryland _(last check 1/1/2026)_
-[cp ](https://elections.maryland.gov/elections/2026/Primary_candidates/gen_cand_lists_2026_1_ALL.csv)<BR>
+https://elections.maryland.gov/elections/2026<BR>
 
 ### North Carolina _(last check 1/1/2026)_
 https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/Candidate_Listing_2026.csv<BR>
