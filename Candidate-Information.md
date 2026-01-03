@@ -1,8 +1,14 @@
+### Alaska _(last check 1/3/2026)_
+https://www.elections.alaska.gov/candidates<BR>
+
 ### Arkansas _(last check 1/1/2026)_
 https://candidates.arkansas.gov<BR>
 
 ### Arizona _(last check 1/1/2026)_
 https://apps.arizona.vote/electioninfo<BR>
+
+### Colorado _(Last check 1/3/2026)_
+https://www.coloradosos.gov/pubs/elections/vote/primaryPetitionCandidates.html<BR>
 
 ### Georgia _(last check 1/1/2026)_
 https://mvp.sos.ga.gov/s/qualifying-candidate-information<BR>
@@ -30,3 +36,6 @@ https://secure.sos.state.or.us/orestar/CFSearchPage.do?cfSearchButtonName=#<BR>
 
 ### Texas _(last check 1/1/2026)_
 https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information<BR>
+
+### Utah _(last check 1/3/2026)_
+https://vote.utah.gov/2026-candidate-filings
