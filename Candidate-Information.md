@@ -25,6 +25,10 @@ https://web.sos.ky.gov/CandidateFilings/<BR>
 ### Maryland _(last check 1/1/2026)_
 https://elections.maryland.gov/elections/2026<BR>
 
+### Michigan _(last check 6/13/2026)_
+https://www.michigan.gov/sos/elections<BR>
+https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=PRI&electionYear=2025<BR>
+
 ### North Carolina _(last check 1/1/2026)_
 https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/Candidate_Listing_2026.csv<BR>
 
