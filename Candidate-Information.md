@@ -13,6 +13,9 @@ https://www.coloradosos.gov/pubs/elections/vote/primaryPetitionCandidates.html<B
 ### Georgia _(last check 1/1/2026)_
 https://mvp.sos.ga.gov/s/qualifying-candidate-information<BR>
 
+### Guam _(last check 7/8/2026)_
+https://gec.guam.gov/candidates-overview<BR>
+
 ### Illinois _(last check 1/1/2026)_
 https://www.elections.il.gov/ElectionOperations/CandidateFilingSearch.aspx?ID=9huvqbsiUWA%3d<BR>
 
