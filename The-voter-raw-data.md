@@ -9,6 +9,11 @@ https://www.sos.arkansas.gov/elections/research
 https://www.sos.ca.gov/elections/voter-registration/voter-registration-information-file-request
 * $ 100
 
+## Kansas
+https://sos.ks.gov<BR>
+https://sos.ks.gov/forms/Elections/CVR.pdf<BR>
+* $ 300
+
 ## Florida
 https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-extract-request<BR>
 https://dos.elections.myflorida.com/candidates
